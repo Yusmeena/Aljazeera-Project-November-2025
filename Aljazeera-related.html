@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .post-container{
+            height: 200px;
+            width: 200px;
+            display: flex;
+            flex-direction: column;
+            /* column-gap: 20px; */
+        }
+
+
+        .post-container .topic-box{
+            margin-bottom: 0px;
+            height: 100px;
+            width: 300px;
+            display: flex;
+            flex-direction: row;
+            column-gap: 20px;
+        }
+
+        .new-links{
+            height: 150px;
+            width: 150px;
+        }
+
+        .new-links a{
+            color: black;
+        }
+
+        .image-box{
+            height: 150px;
+            width: 100px;
+        }
+
+        .news-images{
+            /* height: 70px; */
+            width: 100%;
+            border-radius: 7px;
+        }
+
+        .content p{
+            margin-top: 0px;
+            color: gray;
+        }
+    </style>
+
+</head>
+<body>
+    <div class="post-container"> 
+        <div class="topic-box">
+            <div class="new-links">
+                <a href="">
+                    Lithuania declares state of emergency over smuggler ballons from Belarus
+                </a>
+            </div>
+    
+            <div id="image-box" class="image-box">
+                <img class="news-images" src="/images/AFP__20250826__72GG87Y__v2__HighRes__LithuaniaGovernmentParliament-1765280282.webp" alt="">
+            </div>
+        </div>
+        
+        <div class="content">
+            <p>
+                Moves comes with concern rife that Minsk, 
+                alonside ally Russia is using hybrid warfarer and testing NATO.
+            </p>
+            <div id="date"></div>
+        </div>
+    </div>
+
+    <script>
+        const post_date = Date("9 12 2025")
+       const date = document.getElementById("date").innerHTML = `${post_date}`
+    </script>
+</body>
+</html>
